@@ -1,8 +1,8 @@
 {
   "source": "Football-Data.co.uk",
   "is_live_feed": false,
-  "updated_at": "2026-11-29T12:23:31.757128+00:00",
-  "match_count": 16918,
+  "updated_at": "2026-11-30T14:13:34.242749+00:00",
+  "match_count": 16997,
   "downloaded_files": [
     "https://www.football-data.co.uk/mmz4281/2122/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2122/E1.csv",
@@ -255711,6 +255711,166 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "E0",
+      "date": "27/11/2026",
+      "home": "Nott'm Forest",
+      "away": "Chelsea",
+      "home_goals": 3.0,
+      "away_goals": 2.0,
+      "result": "H",
+      "odds": {
+        "home": 2.4,
+        "draw": 3.3,
+        "away": 2.9
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "28/11/2026",
+      "home": "Leeds",
+      "away": "Coventry",
+      "home_goals": 3.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.48,
+        "draw": 4.33,
+        "away": 6.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "28/11/2026",
+      "home": "Man United",
+      "away": "Brentford",
+      "home_goals": 0.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.75,
+        "away": 3.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "28/11/2026",
+      "home": "Ipswich",
+      "away": "Aston Villa",
+      "home_goals": 2.0,
+      "away_goals": 2.0,
+      "result": "D",
+      "odds": {
+        "home": 3.6,
+        "draw": 3.75,
+        "away": 1.95
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Everton",
+      "away": "Liverpool",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 4.5,
+        "draw": 3.8,
+        "away": 1.75
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "home_goals": 0.0,
+      "away_goals": 1.0,
+      "result": "A",
+      "odds": {
+        "home": 1.57,
+        "draw": 4.5,
+        "away": 5.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Crystal Palace",
+      "away": "Hull",
+      "home_goals": 2.0,
+      "away_goals": 3.0,
+      "result": "A",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.7,
+        "away": 3.9
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 2.8,
+        "draw": 3.3,
+        "away": 2.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Sunderland",
+      "away": "Tottenham",
+      "home_goals": 0.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 3.75,
+        "draw": 3.5,
+        "away": 2.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E0",
+      "date": "29/11/2026",
+      "home": "Arsenal",
+      "away": "Man City",
+      "home_goals": 2.0,
+      "away_goals": 2.0,
+      "result": "D",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.6,
+        "away": 3.7
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "E1",
       "date": "14/08/2026",
       "home": "Wolves",
@@ -258975,6 +259135,198 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "E1",
+      "date": "27/11/2026",
+      "home": "Southampton",
+      "away": "Middlesbrough",
+      "home_goals": 2.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 3.0,
+        "draw": 3.7,
+        "away": 2.2
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Blackburn",
+      "away": "Charlton",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.4,
+        "away": 3.6
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Lincoln",
+      "away": "Wolves",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 6.0,
+        "draw": 3.8,
+        "away": 1.55
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Preston",
+      "away": "Norwich",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 4.5,
+        "draw": 4.0,
+        "away": 1.7
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Birmingham",
+      "away": "Bolton",
+      "home_goals": 2.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 1.53,
+        "draw": 4.33,
+        "away": 5.75
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Derby",
+      "away": "Watford",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 2.25,
+        "draw": 3.25,
+        "away": 3.2
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Millwall",
+      "away": "Burnley",
+      "home_goals": 0.0,
+      "away_goals": 1.0,
+      "result": "A",
+      "odds": {
+        "home": 2.15,
+        "draw": 3.4,
+        "away": 3.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "QPR",
+      "away": "Sheffield United",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.6,
+        "away": 3.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "West Brom",
+      "away": "Bristol City",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.7,
+        "away": 5.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "West Ham",
+      "away": "Stoke",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.65,
+        "draw": 4.33,
+        "away": 4.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "28/11/2026",
+      "home": "Wrexham",
+      "away": "Portsmouth",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.3,
+        "away": 3.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "E1",
+      "date": "29/11/2026",
+      "home": "Swansea",
+      "away": "Cardiff",
+      "home_goals": 3.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.6,
+        "away": 3.4
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "SP1",
       "date": "15/08/2026",
       "home": "Alaves",
@@ -261039,6 +261391,150 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "SP1",
+      "date": "27/11/2026",
+      "home": "Levante",
+      "away": "Santander",
+      "home_goals": 1.0,
+      "away_goals": 3.0,
+      "result": "A",
+      "odds": {
+        "home": 2.0,
+        "draw": 4.0,
+        "away": 3.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "28/11/2026",
+      "home": "Betis",
+      "away": "Vallecano",
+      "home_goals": 0.0,
+      "away_goals": 1.0,
+      "result": "A",
+      "odds": {
+        "home": 1.55,
+        "draw": 4.2,
+        "away": 5.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "28/11/2026",
+      "home": "Malaga",
+      "away": "Ath Bilbao",
+      "home_goals": 3.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 4.75,
+        "draw": 3.75,
+        "away": 1.73
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "28/11/2026",
+      "home": "Elche",
+      "away": "Ath Madrid",
+      "home_goals": 2.0,
+      "away_goals": 3.0,
+      "result": "A",
+      "odds": {
+        "home": 6.5,
+        "draw": 4.75,
+        "away": 1.45
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "28/11/2026",
+      "home": "Real Madrid",
+      "away": "Alaves",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 1.13,
+        "draw": 9.5,
+        "away": 17.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "29/11/2026",
+      "home": "Valencia",
+      "away": "Osasuna",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.25,
+        "away": 3.7
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "29/11/2026",
+      "home": "La Coruna",
+      "away": "Barcelona",
+      "home_goals": 1.0,
+      "away_goals": 5.0,
+      "result": "A",
+      "odds": {
+        "home": 11.0,
+        "draw": 7.5,
+        "away": 1.2
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "29/11/2026",
+      "home": "Celta",
+      "away": "Villarreal",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 2.8,
+        "draw": 3.4,
+        "away": 2.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SP1",
+      "date": "29/11/2026",
+      "home": "Sociedad",
+      "away": "Sevilla",
+      "home_goals": 2.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 2.1,
+        "draw": 3.5,
+        "away": 3.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "D1",
       "date": "28/08/2026",
       "home": "Bayern Munich",
@@ -262474,6 +262970,150 @@
         "home": 1.67,
         "draw": 4.2,
         "away": 4.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "27/11/2026",
+      "home": "Werder Bremen",
+      "away": "M'gladbach",
+      "home_goals": 3.0,
+      "away_goals": 3.0,
+      "result": "D",
+      "odds": {
+        "home": 1.65,
+        "draw": 4.2,
+        "away": 4.75
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "28/11/2026",
+      "home": "FC Koln",
+      "away": "Elversberg",
+      "home_goals": 5.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 2.0,
+        "draw": 3.75,
+        "away": 3.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "28/11/2026",
+      "home": "Hamburg",
+      "away": "Bayern Munich",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 9.0,
+        "draw": 7.0,
+        "away": 1.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "28/11/2026",
+      "home": "Mainz",
+      "away": "Union Berlin",
+      "home_goals": 2.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 1.5,
+        "draw": 4.5,
+        "away": 6.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "28/11/2026",
+      "home": "Paderborn",
+      "away": "Schalke 04",
+      "home_goals": 8.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 2.6,
+        "draw": 3.3,
+        "away": 2.75
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "28/11/2026",
+      "home": "Stuttgart",
+      "away": "Ein Frankfurt",
+      "home_goals": 2.0,
+      "away_goals": 2.0,
+      "result": "D",
+      "odds": {
+        "home": 1.83,
+        "draw": 4.5,
+        "away": 3.6
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "29/11/2026",
+      "home": "Freiburg",
+      "away": "RB Leipzig",
+      "home_goals": 2.0,
+      "away_goals": 2.0,
+      "result": "D",
+      "odds": {
+        "home": 2.7,
+        "draw": 3.75,
+        "away": 2.38
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "29/11/2026",
+      "home": "Hoffenheim",
+      "away": "Augsburg",
+      "home_goals": 0.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 1.73,
+        "draw": 4.33,
+        "away": 4.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "D1",
+      "date": "29/11/2026",
+      "home": "Dortmund",
+      "away": "Leverkusen",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 2.1,
+        "draw": 4.0,
+        "away": 3.0
       }
     },
     {
@@ -264399,6 +265039,134 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "I1",
+      "date": "27/11/2026",
+      "home": "Venezia",
+      "away": "Bologna",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 3.1,
+        "draw": 3.25,
+        "away": 2.4
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "28/11/2026",
+      "home": "Frosinone",
+      "away": "Parma",
+      "home_goals": 3.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.44,
+        "draw": 5.5,
+        "away": 5.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "28/11/2026",
+      "home": "Torino",
+      "away": "Lazio",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 3.4,
+        "draw": 3.3,
+        "away": 2.15
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "28/11/2026",
+      "home": "Inter",
+      "away": "Genoa",
+      "home_goals": 4.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.3,
+        "draw": 5.25,
+        "away": 10.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "29/11/2026",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 3.1,
+        "draw": 3.5,
+        "away": 2.25
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "29/11/2026",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 4.75,
+        "draw": 4.2,
+        "away": 1.67
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "29/11/2026",
+      "home": "Roma",
+      "away": "Monza",
+      "home_goals": 4.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.18,
+        "draw": 7.0,
+        "away": 15.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "I1",
+      "date": "29/11/2026",
+      "home": "Como",
+      "away": "Juventus",
+      "home_goals": 3.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.91,
+        "draw": 3.6,
+        "away": 4.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "F1",
       "date": "21/08/2026",
       "home": "Marseille",
@@ -265978,6 +266746,150 @@
         "home": 1.44,
         "draw": 4.75,
         "away": 6.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "27/11/2026",
+      "home": "Brest",
+      "away": "Paris FC",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 3.4,
+        "draw": 3.4,
+        "away": 2.15
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "28/11/2026",
+      "home": "Angers",
+      "away": "Lens",
+      "home_goals": 2.0,
+      "away_goals": 5.0,
+      "result": "A",
+      "odds": {
+        "home": 4.75,
+        "draw": 4.0,
+        "away": 1.7
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "28/11/2026",
+      "home": "Le Havre",
+      "away": "Strasbourg",
+      "home_goals": 1.0,
+      "away_goals": 3.0,
+      "result": "A",
+      "odds": {
+        "home": 3.25,
+        "draw": 3.4,
+        "away": 2.2
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "28/11/2026",
+      "home": "Le Mans",
+      "away": "Lille",
+      "home_goals": 2.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 3.7,
+        "draw": 3.4,
+        "away": 2.05
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "28/11/2026",
+      "home": "Nice",
+      "away": "Troyes",
+      "home_goals": 4.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 1.67,
+        "draw": 4.0,
+        "away": 5.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "28/11/2026",
+      "home": "Paris SG",
+      "away": "Lorient",
+      "home_goals": 2.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.2,
+        "draw": 6.5,
+        "away": 15.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "29/11/2026",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "home_goals": 0.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 3.6,
+        "draw": 3.75,
+        "away": 1.95
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "29/11/2026",
+      "home": "Toulouse",
+      "away": "Rennes",
+      "home_goals": 3.0,
+      "away_goals": 2.0,
+      "result": "H",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.6,
+        "away": 2.6
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "F1",
+      "date": "29/11/2026",
+      "home": "Lyon",
+      "away": "Monaco",
+      "home_goals": 1.0,
+      "away_goals": 3.0,
+      "result": "A",
+      "odds": {
+        "home": 2.3,
+        "draw": 3.4,
+        "away": 3.0
       }
     },
     {
@@ -267855,6 +268767,150 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "N1",
+      "date": "27/11/2026",
+      "home": "Groningen",
+      "away": "Willem II",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 1.3,
+        "draw": 5.5,
+        "away": 9.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "28/11/2026",
+      "home": "Excelsior",
+      "away": "Telstar",
+      "home_goals": 1.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.95,
+        "draw": 3.5,
+        "away": 3.9
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "28/11/2026",
+      "home": "PSV Eindhoven",
+      "away": "Go Ahead Eagles",
+      "home_goals": 4.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.22,
+        "draw": 6.5,
+        "away": 11.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "28/11/2026",
+      "home": "Cambuur",
+      "away": "Sparta Rotterdam",
+      "home_goals": 2.0,
+      "away_goals": 2.0,
+      "result": "D",
+      "odds": {
+        "home": 2.15,
+        "draw": 3.75,
+        "away": 3.1
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "29/11/2026",
+      "home": "Den Haag",
+      "away": "Utrecht",
+      "home_goals": 3.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 2.7,
+        "draw": 3.6,
+        "away": 2.4
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "29/11/2026",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 2.15,
+        "draw": 4.0,
+        "away": 2.8
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "29/11/2026",
+      "home": "For Sittard",
+      "away": "Heerenveen",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 4.0,
+        "draw": 3.6,
+        "away": 1.91
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "29/11/2026",
+      "home": "Zwolle",
+      "away": "AZ Alkmaar",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 5.5,
+        "draw": 4.5,
+        "away": 1.55
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "N1",
+      "date": "29/11/2026",
+      "home": "Nijmegen",
+      "away": "Twente",
+      "home_goals": 0.0,
+      "away_goals": 1.0,
+      "result": "A",
+      "odds": {
+        "home": 3.9,
+        "draw": 3.6,
+        "away": 1.91
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "P1",
       "date": "07/08/2026",
       "home": "Estoril",
@@ -269423,6 +270479,118 @@
     {
       "source": "Football-Data.co.uk",
       "season": "2627",
+      "league": "P1",
+      "date": "27/11/2026",
+      "home": "Maritimo",
+      "away": "Nacional",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 2.05,
+        "draw": 3.25,
+        "away": 3.5
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "28/11/2026",
+      "home": "Arouca",
+      "away": "Rio Ave",
+      "home_goals": 0.0,
+      "away_goals": 0.0,
+      "result": "D",
+      "odds": {
+        "home": 1.61,
+        "draw": 3.8,
+        "away": 5.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "28/11/2026",
+      "home": "Moreirense",
+      "away": "Santa Clara",
+      "home_goals": 0.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 3.1,
+        "draw": 3.1,
+        "away": 2.35
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "28/11/2026",
+      "home": "Academico Viseu",
+      "away": "Alverca",
+      "home_goals": 1.0,
+      "away_goals": 2.0,
+      "result": "A",
+      "odds": {
+        "home": 2.5,
+        "draw": 3.2,
+        "away": 2.75
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "28/11/2026",
+      "home": "Guimaraes",
+      "away": "Estrela",
+      "home_goals": 1.0,
+      "away_goals": 1.0,
+      "result": "D",
+      "odds": {
+        "home": 1.62,
+        "draw": 3.75,
+        "away": 5.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "29/11/2026",
+      "home": "Gil Vicente",
+      "away": "Estoril",
+      "home_goals": 4.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 1.76,
+        "draw": 3.6,
+        "away": 4.33
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "P1",
+      "date": "29/11/2026",
+      "home": "Porto",
+      "away": "Sp Lisbon",
+      "home_goals": 2.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.86,
+        "draw": 3.5,
+        "away": 3.9
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
       "league": "SC0",
       "date": "31/07/2026",
       "home": "Dundee United",
@@ -270746,6 +271914,102 @@
         "home": 1.25,
         "draw": 6.0,
         "away": 11.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "28/11/2026",
+      "home": "Aberdeen",
+      "away": "Dundee",
+      "home_goals": 2.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 1.85,
+        "draw": 3.75,
+        "away": 3.9
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "28/11/2026",
+      "home": "Dundee United",
+      "away": "St Johnstone",
+      "home_goals": 2.0,
+      "away_goals": 7.0,
+      "result": "A",
+      "odds": {
+        "home": 1.67,
+        "draw": 4.2,
+        "away": 4.33
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "28/11/2026",
+      "home": "Rangers",
+      "away": "Falkirk",
+      "home_goals": 2.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 1.22,
+        "draw": 6.5,
+        "away": 11.0
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "28/11/2026",
+      "home": "St Mirren",
+      "away": "Kilmarnock",
+      "home_goals": 1.0,
+      "away_goals": 4.0,
+      "result": "A",
+      "odds": {
+        "home": 2.15,
+        "draw": 3.5,
+        "away": 3.2
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "28/11/2026",
+      "home": "Motherwell",
+      "away": "Hibernian",
+      "home_goals": 3.0,
+      "away_goals": 0.0,
+      "result": "H",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.6,
+        "away": 2.55
+      }
+    },
+    {
+      "source": "Football-Data.co.uk",
+      "season": "2627",
+      "league": "SC0",
+      "date": "29/11/2026",
+      "home": "Hearts",
+      "away": "Celtic",
+      "home_goals": 3.0,
+      "away_goals": 1.0,
+      "result": "H",
+      "odds": {
+        "home": 3.6,
+        "draw": 4.0,
+        "away": 1.85
       }
     }
   ]
